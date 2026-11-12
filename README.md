@@ -120,30 +120,6 @@
   </p>
   <br/>
   
-  <!-- Languages & Frameworks -->
-<!-- <h2 align="center"> <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 25px>  &nbsp;Languages &amp; Frameworks&nbsp;  <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 25px> </h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dart,flutter,kotlin,python,flask,java,js,react,php,html,css,bash&perline=6" alt="Languages and Frameworks" />
-</p>
-<br/> -->
-
-<!-- Backend, Cloud & Databases -->
-<!-- <h2 align="center"> <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 25px>  &nbsp;Backend, Cloud &amp; Databases&nbsp;  <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 25px> </h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase,cloudflare,netlify&perline=6" alt="Backend, Cloud and Databases" />
-</p>
-<br/> -->
-
-<!-- Tools & Environments -->
-<!-- <h2 align="center"> <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 25px>  &nbsp;Tools &amp; Environments&nbsp;  <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 25px> </h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,kali,ubuntu,postman,androidstudio,vscode,pycharm,idea,figma&perline=6" alt="Tools and Environments" />
-</p>
-<br/> -->
-
 <!-- Core Focus Areas -->
 <h2 align="center"> <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 25px>  &nbsp;Core Focus Areas&nbsp;  <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 25px> </h2>
 
