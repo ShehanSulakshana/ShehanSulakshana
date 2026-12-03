@@ -189,6 +189,9 @@
   <img src="https://yourinsights.vercel.app/api/insight?username=ShehanSulakshana&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true&hide_langs=TypeScript" alt="Refresh the browser !" />
 </p>
 
+ <p align="center">
+  <img width="85%" height="80%" src="https://git-wrapped.com/api/github/wrapped-card?username=ShehanSulakshana&theme=0" alt="My 2026 GitHub Wrapped - Refresh the browser !" />
+</p>
 
   
   <br><br>
@@ -202,10 +205,11 @@
   </h2>
   <div align="center">
       <a href="https://github.com/CarterPerez-dev/github-profile-trophy">
-          <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=ShehanSulakshana&theme=dracula&row=2&column=4&margin-w=5&margin-h=5" alt="TROPHY" width="35%" />
+          <img src="https://github-trophies-orpin.vercel.app/api/?username=ShehanSulakshana&theme=dracula&no-frame=true&no-bg=true&row=2&column=4&margin-w=5&margin-h=5&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC" alt="TROPHY" width="35%" />
       </a>
   </div>
-  
+
+
   
   </br>   
   
@@ -215,7 +219,7 @@
   
   
   
-  </br></br></br>
+  </br>
   
   <!--FOOTER AREA -->
   
