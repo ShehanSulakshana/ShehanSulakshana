@@ -189,10 +189,12 @@
   <img src="https://yourinsights.vercel.app/api/insight?username=ShehanSulakshana&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true&hide_langs=TypeScript" alt="Refresh the browser !" />
 </p>
 
- <p align="center">
-  <img width="85%" height="80%" src="https://git-wrapped.com/api/github/wrapped-card?username=ShehanSulakshana&theme=0" alt="My 2026 GitHub Wrapped - Refresh the browser !" />
+<p align="center">
+  <img src="https://git-wrapped.com/api/github/wrapped-card?username=ShehanSulakshana&theme=0" alt="My 2026 GitHub Wrapped - Refresh the browser !" width="50%" align="middle" />
+  <a href="https://github.com/CarterPerez-dev/github-profile-trophy">
+    <img src="https://gitcity.natrajx.in/api/svg?username=ShehanSulakshana&theme=isometric" alt="GitCity" width="35%" align="middle" />
+  </a>
 </p>
-
   
   <br><br>
   
@@ -219,7 +221,8 @@
   
   
   
-  </br>
+  </br></br>
+
   
   <!--FOOTER AREA -->
   
